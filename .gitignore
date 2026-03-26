@@ -1,0 +1,48 @@
+# Build
+/build/
+/out/
+/dist/
+/cmake-build-*/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+CTestTestfile.cmake
+cmake_install.cmake
+compile_commands.json
+
+# Conan
+.conan/
+generators/
+
+# vcpkg
+/vcpkg_installed/
+
+# IDE
+.idea/
+.vscode/
+.vs/
+
+# Binaries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+*.pdb
+
+# Coverage
+*.gcda
+*.gcno
+*.profraw
+*.profdata
+coverage/
+lcov.info
+
+# Python
+__pycache__/
+.venv/
